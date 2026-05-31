@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>SentimentAI — Multi-Model Sentiment Dashboard</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Syne:wght@400;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/static/css/style.css" />
+</head>
+<body>
+  <header>
+    <div class="logo">🧠 SentimentAI</div>
+    <div class="tagline">BERT × GPT-4o sentiment analysis</div>
+  </header>
+
+  <main>
+    <section class="card input-card">
+      <label for="textInput">Analyze text</label>
+      <textarea id="textInput" placeholder="Enter any text — a review, tweet, comment, headline…" rows="4"></textarea>
+      <button id="analyzeBtn" onclick="analyze()">
+        <span class="btn-text">Analyze →</span>
+        <span class="spinner" style="display:none">⏳</span>
+      </button>
+    </section>
+
+    <section class="card result-card" id="resultCard" style="display:none">
+      <div class="result-header">
+        <div class="label-badge" id="labelBadge">—</div>
+        <div class="confidence-display">
+          <span id="confidenceText">—</span> confidence
+        </div>
+      </div>
+
+      <div class="bar-container">
+        <div class="bar-row">
+          <span>Positive</span>
+          <div class="bar-track"><div class="bar-fill positive" id="posBar"></div></div>
+          <span id="posScore">—</span>
+        </div>
+        <div class="bar-row">
+          <span>Negative</span>
+          <div class="bar-track"><div class="bar-fill negative" id="negBar"></div></div>
+          <span id="negScore">—</span>
+        </div>
+      </div>
+
+      <div class="explanation-block">
+        <div class="explanation-label">💬 GPT-4o Explanation</div>
+        <div class="explanation-text" id="explanationText">—</div>
+      </div>
+
+      <div class="model-chips">
+        <span class="chip">🤖 bert-base-uncased</span>
+        <span class="chip">✨ gpt-4o</span>
+      </div>
+    </section>
+
+    <section class="card batch-card">
+      <div class="batch-title">Batch Analysis</div>
+      <p>Upload a <code>.csv</code> with a <code>text</code> column to analyze multiple entries.</p>
+      <div class="file-zone" id="dropZone">
+        <input type="file" id="csvFile" accept=".csv" onchange="handleFile(this)" />
+        <label for="csvFile">📂 Drop CSV here or click to browse</label>
+      </div>
+      <div id="batchResults"></div>
+    </section>
+  </main>
+
+  <footer>
+    Built with PyTorch · HuggingFace · OpenAI · Flask &nbsp;|&nbsp;
+    <a href="https://github.com/YOUR_USERNAME/sentiment-ai" target="_blank">GitHub →</a>
+  </footer>
+
+  <script src="/static/js/app.js"></script>
+</body>
+</html>

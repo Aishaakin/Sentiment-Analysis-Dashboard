@@ -1,0 +1,12 @@
+.env
+.env.example
+__pycache__/
+*.pyc
+*.pyo
+models/bert_sentiment/
+.DS_Store
+venv/
+.venv/
+*.egg-info/
+dist/
+build/

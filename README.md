@@ -1,4 +1,4 @@
-T took an Introduction to AI and ML course on Linkdein and Coursera a year ago during my third year in school, I didn't really build any projects on that yet. What made me made this simple SentimentAI projects was to understand CSC 437 course better, though it was a basic concepts that didn't include tools and advance concepts in the course but I just wanted to add something on my github about AI since I have a taken a course before in the past
+I took an Introduction to AI and ML course on linkedin learning a year ago during my third year in school, I didn't really build any projects on that yet. What made me made this simple SentimentAI projects was to understand CSC 437 course better, though it was about basic concepts that didn't include tools and advance concepts in the course but I just wanted to add something on my github about AI since I have a taken a course before in the past.
 
 
 # SentimentAI — Multi-Model Sentiment Analysis Dashboard
